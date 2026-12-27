@@ -28,9 +28,9 @@ This project detects dental diseases from dental X-ray images using YOLOv8 deep 
 - Dental Radiographs / X-ray Images
 
 ## 👥 Team Members
-- Bennuri Bhumika (23QA1A0518)
+- A.Thrisha (23QA1A0505)
 - CH. Manish (23QA1A0527)
-- A. Thrisha (23QA1A0505)
+- Bennuri Bhumika (23QA1A0518)
 - Sruthi Hasini (23QA1A0543)
 
 **Guide:** Mrs. L. Manogna, M.Tech - Assistant Professor, Dept. of CSE
